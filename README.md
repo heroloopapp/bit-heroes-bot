@@ -4,6 +4,8 @@
 
 **Website and download:** https://heroloop.org<br>
 **Watch it play:** https://youtu.be/lpSL57R2pyQ<br>
+**Video guides:** https://www.youtube.com/@HeroLoopBot<br>
+**Free Bit Heroes guides:** https://heroloop.org/bit-heroes-guides.html<br>
 **Discord:** https://discord.gg/EMkGjmuB3
 
 [![HeroLoop: press F9, Bit Heroes plays itself](https://heroloop.org/assets/og.jpg)](https://heroloop.org)
@@ -40,7 +42,7 @@ BHBot's repository was archived in January 2021, and BHBotUnity's author stopped
 
 ## Price
 
-**$9.99 per week**, billed weekly through Stripe. Cancel any time; it keeps working until the paid week ends. 7-day refund if we can't get it running on your PC.
+**$4.99 per week**, billed weekly through Stripe. Cancel any time; it keeps working until the paid week ends. 7-day refund if we can't get it running on your PC.
 
 ## Please read
 
